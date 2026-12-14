@@ -1,1 +1,1 @@
-https://github.com/llama5806/first-project
+https://github.com/llama5806/ono-tebe-nado
